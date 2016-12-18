@@ -1,3 +1,4 @@
+<h2>AngularJS Training Outline</h2>
 <ul>
 <li>Introduction to AngularJS
 <ul>
